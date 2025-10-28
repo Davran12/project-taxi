@@ -1,0 +1,276 @@
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  max-width: 1468px;
+  height: 100px;
+  background-color: black;
+  border-radius: 15px;
+  margin: 5px auto;
+  padding: 0 50px;
+  box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 20px;
+}
+
+/* Левый блок */
+.leftNav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-shrink: 1;
+}
+
+.navLinks {
+  display: flex;
+  gap: 35px;
+  flex-shrink: 1;
+  font-size: 18px;
+}
+
+.navLinks p {
+  color: #f3f0e7;
+  margin: 0;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* Правый блок */
+.rightNavbar {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.logoYandex {
+  padding-right: 30px;
+}
+
+.rightNavbar img {
+  height: 24px;
+  margin-right: 10px;
+}
+
+.rightNavbar span {
+  color: #f3f0e7;
+  padding-right: 60px;
+}
+
+button {
+  width: 25px;
+  height: 25px;
+  border: none;
+  color: #737373;
+  background: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-bottom: 2px solid transparent;
+  padding-bottom: 3px;
+
+  &:hover {
+    background-color: #333;
+    color: #ffffff;
+  }
+}
+
+.active {
+  color: #ffffff;
+  border-bottom: 2px solid #ffc806;
+  font-weight: bold;
+}
+
+.rightNavbar button:hover {
+  background-color: #333;
+  border-color: #f3f0e7;
+  color: #ffffff;
+}
+
+/* HERO */
+.sectionHero {
+  width: 1468px;
+  height: 618px;
+  display: flex;
+  align-items: flex-start;
+  margin: 20px auto 0 auto;
+  flex-wrap: wrap;
+  background: linear-gradient(#ffd43c, #ffc806, #f4af2f);
+  border-radius: 15px;
+  padding: 0;
+}
+
+/* ФОРМА */
+.formTaxi {
+  margin-top: 20px;
+  margin-left: 20px;
+  width: 612px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background-color: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-sizing: border-box;
+  height: 580px;
+}
+
+.options {
+  position: absolute;
+  width: 100%;
+  top: 100%;
+  left: 0;
+  background: #000;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  z-index: 10;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 5px;
+  display: block;
+}
+
+/* ====== Телефон с выбором страны ====== */
+.phoneInput {
+  display: flex;
+  gap: 10px;
+}
+
+.countryCode {
+  width: 70px !important;
+  height: 55px !important;
+  font-size: 14px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  cursor: pointer;
+  appearance: none;
+  transition: 0.2s;
+}
+
+.countryCode:hover {
+  border-color: #000;
+}
+
+.phoneInput input {
+  flex: 1;
+  height: 55px;
+  padding: 8px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #f3f0e7;
+}
+
+/* =============================================== */
+
+.formTaxi h1 {
+  margin-top: 30px !important;
+  margin-left: 20px !important;
+  font-size: 38px;
+  font-style: 700;
+  margin: 0 0 10px 0;
+}
+
+.formTaxi p,
+.formTaxi h5 {
+  font-size: 16px;
+  color: #1e1e1e;
+}
+
+.formTaxi input {
+  background-color: #f3f0e7;
+  height: 55px;
+}
+
+.formTaxi input,
+.formTaxi select,
+.formTaxi button {
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.formText {
+  color: #737373 !important;
+  padding-left: 300px;
+  margin-top: 50px;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.checkboxLabel input {
+  width: 15px !important;
+  height: 15px !important;
+}
+
+.formTaxi button {
+  height: 40px;
+  background-color: black;
+  color: white;
+  cursor: pointer;
+  border: none;
+  transition: 0.2s;
+}
+
+.formTaxi button:hover {
+  background-color: #333;
+}
+
+.formRow {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.formRow label {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  font-size: 16px;
+}
+
+.formRow input,
+.formRow select {
+  background-color: #f3f0e7;
+  width: 236px;
+  height: 55px;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+/* КАРТА */
+.mapTaxi {
+  flex: 1 1 50%;
+  margin: 0;
+}
+
+.mapTaxi img {
+  padding-top: 83px;
+  width: 834px;
+  height: 490px;
+  border-radius: 0;
+}
